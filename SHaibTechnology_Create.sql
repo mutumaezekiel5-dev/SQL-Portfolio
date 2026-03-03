@@ -31,3 +31,11 @@ Insert Into ShaibTechnologySalary Values
 (20017, 'Senior Sales Representative', 40000, 'Female'),
 (20018, 'Sales Representative',35000, 'Female'),
 (20019, 'Event Manager',65000, 'Male')
+
+Select *
+
+From sqltutorial.dbo.SHAIBTECHNOLOGY as Shaib
+
+Full Join  SQLTutorial.dbo.ShaibTechnologySalary as ShaibS
+
+on Shaib.Employeeid = ShaibS.Employeeid
